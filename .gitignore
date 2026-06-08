@@ -1,0 +1,19 @@
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.vectorstore/# Python
+__pycache__/
+*.py[cod]
+*.env
+.venv/
+venv/
+.env
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
